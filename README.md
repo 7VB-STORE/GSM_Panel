@@ -1,4 +1,4 @@
-Test Panel GSM_1.0.2
+Goose Steam Manager 2.0.1
 #
 Структура:
 app.py
